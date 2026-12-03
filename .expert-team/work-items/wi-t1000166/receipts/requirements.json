@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "requirements:1",
+  "receiptType": "requirements-baseline",
+  "specId": "general-application-development-spec",
+  "graphRevision": 5,
+  "actionId": "requirements",
+  "inputRevision": 0,
+  "stateVersion": 1,
+  "outcome": "passed",
+  "contentHash": "sha256:e6a01f846d407c6837857d80ee7e312cc40b9462001e7d2c4d04fba6b1b20863",
+  "createdAt": "2026-12-03T12:17:28.676Z",
+  "timing": {
+    "startedAt": "2026-12-03T12:15:53.449Z",
+    "completedAt": "2026-12-03T12:17:28.676Z",
+    "durationMs": 95227
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000166/requirements.md",
+      "bytes": 2583,
+      "sha256": "sha256:4322b252caead12ff9ad5a399af398108415035d949da926ae46c2a85d565853",
+      "title": "概念版汽车模型 — 需求"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "artifact-requirements-md-exists",
+      "status": "passed"
+    },
+    {
+      "checkId": "ac-fields-complete",
+      "status": "passed"
+    }
+  ]
+}

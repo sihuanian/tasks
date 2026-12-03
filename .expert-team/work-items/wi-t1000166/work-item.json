@@ -1,0 +1,16 @@
+{
+  "workItemId": "wi-t1000166",
+  "applicationId": "application",
+  "applicationBaseline": {
+    "revision": 0,
+    "snapshotHash": null
+  },
+  "workItemType": "initial-build",
+  "title": "画一个概念版汽车模型\n\n画一个概念版汽车模型\n\n本阶段任务输入已按任务版本 3 冻结；后续任务编辑不改变本阶段依据。\n\n{\"schemaVersion\":1,\"issueId\":\"33887177582583808\",\"issueCode\":\"T1000166\",\"issueTaskId\":\"33887177884573696\",\"roundKey\":\"33887177821659136\",\"issueRevision\":3,\"title\":\"画一个概念版汽车模型\",\"description\":\"画一个概念版汽车模型\",\"priority\":\"normal\",\"kind\":\"feature\",\"expertTeamId\":\"general-application-development\",\"workDescription\":\"requirements\",\"attachments\":[]}",
+  "request": "画一个概念版汽车模型\n\n画一个概念版汽车模型\n\n本阶段任务输入已按任务版本 3 冻结；后续任务编辑不改变本阶段依据。\n\n{\"schemaVersion\":1,\"issueId\":\"33887177582583808\",\"issueCode\":\"T1000166\",\"issueTaskId\":\"33887177884573696\",\"roundKey\":\"33887177821659136\",\"issueRevision\":3,\"title\":\"画一个概念版汽车模型\",\"description\":\"画一个概念版汽车模型\",\"priority\":\"normal\",\"kind\":\"feature\",\"expertTeamId\":\"general-application-development\",\"workDescription\":\"requirements\",\"attachments\":[]}",
+  "issueId": "33887177582583808",
+  "status": "active",
+  "specId": "general-application-development-spec",
+  "revision": 0,
+  "createdAt": "2026-12-03T12:15:53.360Z"
+}
