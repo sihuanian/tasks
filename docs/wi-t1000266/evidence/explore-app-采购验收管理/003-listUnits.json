@@ -1,0 +1,31 @@
+{
+  "command": "listUnits",
+  "selector": "uhyl_purchase_acceptance",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": {
+      "bizAppId": "622DNVRS0BAL",
+      "errorCode": null,
+      "message": null,
+      "success": true,
+      "units": [
+        {
+          "bizAppId": "622DNVRS0BAL",
+          "children": [],
+          "description": "",
+          "id": "622DNVUUP0OI",
+          "isLeaf": "0",
+          "name": "首页",
+          "number": "MainPage",
+          "parentId": "",
+          "seq": 1,
+          "unitType": null
+        }
+      ]
+    },
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

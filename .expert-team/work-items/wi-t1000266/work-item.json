@@ -1,0 +1,16 @@
+{
+  "workItemId": "wi-t1000266",
+  "applicationId": "application",
+  "applicationBaseline": {
+    "revision": 0,
+    "snapshotHash": null
+  },
+  "workItemType": "initial-build",
+  "title": "创建休假申请单\n\n创建休假申请单\n\n本阶段任务输入已按任务版本 3 冻结；后续任务编辑不改变本阶段依据。\n\n{\"schemaVersion\":1,\"issueId\":\"40637201783984128\",\"issueCode\":\"T1000266\",\"issueTaskId\":\"40637201947561984\",\"roundKey\":\"40637201838510080\",\"issueRevision\":3,\"title\":\"创建休假申请单\",\"description\":\"创建休假申请单\",\"priority\":\"normal\",\"kind\":\"feature\",\"expertTeamId\":\"cosmic-development\",\"workDescription\":\"requirements\",\"attachments\":[],\"upstreamArtifacts\":[]}",
+  "request": "创建休假申请单\n\n创建休假申请单\n\n本阶段任务输入已按任务版本 3 冻结；后续任务编辑不改变本阶段依据。\n\n{\"schemaVersion\":1,\"issueId\":\"40637201783984128\",\"issueCode\":\"T1000266\",\"issueTaskId\":\"40637201947561984\",\"roundKey\":\"40637201838510080\",\"issueRevision\":3,\"title\":\"创建休假申请单\",\"description\":\"创建休假申请单\",\"priority\":\"normal\",\"kind\":\"feature\",\"expertTeamId\":\"cosmic-development\",\"workDescription\":\"requirements\",\"attachments\":[],\"upstreamArtifacts\":[]}",
+  "issueId": "40637201783984128",
+  "status": "active",
+  "specId": "cosmic-development-spec",
+  "revision": 0,
+  "createdAt": "2026-12-22T03:18:53.701Z"
+}

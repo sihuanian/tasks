@@ -1,0 +1,25 @@
+{
+  "command": "queryForms",
+  "selector": "采购验收管理",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": [
+      {
+        "formId": "622DNYPA=VND",
+        "formNumber": "uhyl_purchase_acceptance_apphome",
+        "formName": "采购验收管理_应用首页",
+        "modelType": "DynamicFormModel",
+        "appId": "622DNVRS0BAL",
+        "appNumber": "uhyl_purchase_acceptance",
+        "appName": "采购验收管理",
+        "cloudId": "18Y2T5WS5AFV",
+        "cloudNumber": "ESC",
+        "cloudName": "员工服务云"
+      }
+    ],
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

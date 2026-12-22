@@ -1,0 +1,104 @@
+{
+  "command": "queryFormsByApp",
+  "selector": "uhyl_purchase_acceptance",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": [
+      {
+        "formId": "626C2KQ7Y=HO",
+        "formNumber": "uhyl_cre_p_application",
+        "formName": "信用客户申请表",
+        "modelType": "BillFormModel",
+        "appId": "622DNVRS0BAL",
+        "appNumber": "uhyl_purchase_acceptance",
+        "appName": "采购验收管理",
+        "cloudId": "18Y2T5WS5AFV",
+        "cloudNumber": "ESC",
+        "cloudName": "员工服务云",
+        "bizunitId": "622DNVUUP0OI"
+      },
+      {
+        "formId": "6235U/YH4JSV",
+        "formNumber": "uhyl_training_request",
+        "formName": "员工培训申请单",
+        "modelType": "BillFormModel",
+        "appId": "622DNVRS0BAL",
+        "appNumber": "uhyl_purchase_acceptance",
+        "appName": "采购验收管理",
+        "cloudId": "18Y2T5WS5AFV",
+        "cloudNumber": "ESC",
+        "cloudName": "员工服务云",
+        "bizunitId": "622DNVUUP0OI"
+      },
+      {
+        "formId": "626C2KQ7YA5Y",
+        "formNumber": "uhyl_cas_c_application",
+        "formName": "现金客户申请表",
+        "modelType": "BillFormModel",
+        "appId": "622DNVRS0BAL",
+        "appNumber": "uhyl_purchase_acceptance",
+        "appName": "采购验收管理",
+        "cloudId": "18Y2T5WS5AFV",
+        "cloudNumber": "ESC",
+        "cloudName": "员工服务云",
+        "bizunitId": "622DNVUUP0OI"
+      },
+      {
+        "formId": "6233UNI33XAU",
+        "formNumber": "uhyl_repair_request",
+        "formName": "设备维修申请单",
+        "modelType": "BillFormModel",
+        "appId": "622DNVRS0BAL",
+        "appNumber": "uhyl_purchase_acceptance",
+        "appName": "采购验收管理",
+        "cloudId": "18Y2T5WS5AFV",
+        "cloudNumber": "ESC",
+        "cloudName": "员工服务云",
+        "bizunitId": "622DNVUUP0OI"
+      },
+      {
+        "formId": "622DVOZ+BM/1",
+        "formNumber": "uhyl_pur_a_requisition",
+        "formName": "采购验收申请单",
+        "modelType": "BillFormModel",
+        "appId": "622DNVRS0BAL",
+        "appNumber": "uhyl_purchase_acceptance",
+        "appName": "采购验收管理",
+        "cloudId": "18Y2T5WS5AFV",
+        "cloudNumber": "ESC",
+        "cloudName": "员工服务云",
+        "bizunitId": "622DNVUUP0OI"
+      },
+      {
+        "formId": "622DNYPA=VND",
+        "formNumber": "uhyl_purchase_acceptance_apphome",
+        "formName": "采购验收管理_应用首页",
+        "modelType": "DynamicFormModel",
+        "appId": "622DNVRS0BAL",
+        "appNumber": "uhyl_purchase_acceptance",
+        "appName": "采购验收管理",
+        "cloudId": "18Y2T5WS5AFV",
+        "cloudNumber": "ESC",
+        "cloudName": "员工服务云",
+        "bizunitId": "622DNVUUP0OI"
+      },
+      {
+        "formId": "622I0EQFVWWE",
+        "formNumber": "uhyl_sr_return_request",
+        "formName": "销售退货申请单",
+        "modelType": "BillFormModel",
+        "appId": "622DNVRS0BAL",
+        "appNumber": "uhyl_purchase_acceptance",
+        "appName": "采购验收管理",
+        "cloudId": "18Y2T5WS5AFV",
+        "cloudNumber": "ESC",
+        "cloudName": "员工服务云",
+        "bizunitId": "622DNVUUP0OI"
+      }
+    ],
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

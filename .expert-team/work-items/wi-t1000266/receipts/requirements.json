@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "requirements:1",
+  "receiptType": "cosmic-requirements",
+  "specId": "cosmic-development-spec",
+  "graphRevision": 17,
+  "actionId": "requirements",
+  "inputRevision": 0,
+  "stateVersion": 1,
+  "outcome": "passed",
+  "contentHash": "sha256:0c3fa7279b3cdea37d7b75061da04b4ded8cd73f4fc176c2bc561faa0996fa85",
+  "createdAt": "2026-12-22T05:35:34.177Z",
+  "timing": {
+    "startedAt": "2026-12-22T03:18:53.776Z",
+    "completedAt": "2026-12-22T05:35:34.177Z",
+    "durationMs": 8200401
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000266/休假申请单-PRD.md",
+      "bytes": 18383,
+      "sha256": "sha256:d6d063fff41a288b6fcc82d8b673dbf1dacb10a19948f14affd75cf868ab0601",
+      "title": "休假申请单"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "requirements:artifact-validation",
+      "status": "passed"
+    },
+    {
+      "checkId": "requirements:review",
+      "status": "passed"
+    },
+    {
+      "checkId": "requirements:clarification",
+      "status": "passed",
+      "readiness": {
+        "mode": "document",
+        "files": [
+          {
+            "path": "/Users/kingdee/lingeebuild-beta/workspaces/8849d0f7ed17f519a91f637246fa60c1/tasks/.lingee-multi-repo/tasks/wi-t1000266/repos/repo_992a241a730588dc/docs/wi-t1000266/休假申请单-PRD.md",
+            "mode": "document",
+            "semanticHash": "sha256:d6d063fff41a288b6fcc82d8b673dbf1dacb10a19948f14affd75cf868ab0601",
+            "revision": 1
+          }
+        ],
+        "semanticHash": "sha256:402b517956889c41bda4f0dc0918b80c5fa6e9089d31ec76a69b191a3bed472c",
+        "revision": 1
+      }
+    }
+  ]
+}
