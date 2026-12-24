@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "requirements:1",
+  "receiptType": "cosmic-requirements",
+  "specId": "cosmic-development-spec",
+  "graphRevision": 17,
+  "actionId": "requirements",
+  "inputRevision": 0,
+  "stateVersion": 1,
+  "outcome": "passed",
+  "contentHash": "sha256:d84b2b2762072dcb19d552ff4a6f379fd738a2fde37a35ac184c8d8947807a7d",
+  "createdAt": "2026-12-24T05:35:33.347Z",
+  "timing": {
+    "startedAt": "2026-12-24T05:22:47.062Z",
+    "completedAt": "2026-12-24T05:35:33.347Z",
+    "durationMs": 766285
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000346/采购验收申请单-PRD.md",
+      "bytes": 27370,
+      "sha256": "sha256:249f9d54d0a46b4d58eb3c811846ad10893e4473287d2dd46e31e6110e067b99",
+      "title": "采购验收申请单"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "requirements:artifact-structure",
+      "status": "passed"
+    },
+    {
+      "checkId": "requirements:review",
+      "status": "passed"
+    },
+    {
+      "checkId": "requirements:clarification",
+      "status": "passed",
+      "readiness": {
+        "mode": "document",
+        "files": [
+          {
+            "path": "/Users/kingdee/lingeebuild-beta/workspaces/8849d0f7ed17f519a91f637246fa60c1/tasks/.lingee-multi-repo/tasks/wi-t1000346/repos/repo_992a241a730588dc/docs/wi-t1000346/采购验收申请单-PRD.md",
+            "mode": "document",
+            "semanticHash": "sha256:249f9d54d0a46b4d58eb3c811846ad10893e4473287d2dd46e31e6110e067b99",
+            "revision": 1
+          }
+        ],
+        "semanticHash": "sha256:ace362c600567281ca3c83920a0310d4b18c585c78e83a5c6197de26e8ea3ef7",
+        "revision": 1
+      }
+    }
+  ]
+}

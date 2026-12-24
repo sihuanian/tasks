@@ -1,0 +1,49 @@
+{
+  "command": "queryForms",
+  "selector": "采购验收",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": [
+      {
+        "formId": "1TPCVE/UQ46L",
+        "formNumber": "pm_puracceptbill",
+        "formName": "采购验收单",
+        "modelType": "BillFormModel",
+        "appId": "/JJVO8XV9MVB",
+        "appNumber": "pm",
+        "appName": "采购管理",
+        "cloudId": "/I7NEN/7XUFC",
+        "cloudNumber": "SCMC",
+        "cloudName": "供应链云"
+      },
+      {
+        "formId": "622DVOZ+BM/1",
+        "formNumber": "uhyl_pur_a_requisition",
+        "formName": "采购验收申请单",
+        "modelType": "BillFormModel",
+        "appId": "622DNVRS0BAL",
+        "appNumber": "uhyl_purchase_acceptance",
+        "appName": "采购验收管理",
+        "cloudId": "18Y2T5WS5AFV",
+        "cloudNumber": "ESC",
+        "cloudName": "员工服务云"
+      },
+      {
+        "formId": "622DNYPA=VND",
+        "formNumber": "uhyl_purchase_acceptance_apphome",
+        "formName": "采购验收管理_应用首页",
+        "modelType": "DynamicFormModel",
+        "appId": "622DNVRS0BAL",
+        "appNumber": "uhyl_purchase_acceptance",
+        "appName": "采购验收管理",
+        "cloudId": "18Y2T5WS5AFV",
+        "cloudNumber": "ESC",
+        "cloudName": "员工服务云"
+      }
+    ],
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

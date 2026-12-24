@@ -1,0 +1,109 @@
+{
+  "command": "queryForms",
+  "selector": "计量单位",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": [
+      {
+        "formId": "=K7M7KSSWWA",
+        "formNumber": "bd_multimeasureunit",
+        "formName": "物料多计量单位",
+        "modelType": "BaseFormModel",
+        "appId": "0efa1992000000ac",
+        "appNumber": "basedata",
+        "appName": "基础资料",
+        "cloudId": "0QLCSO6KKZC9",
+        "cloudNumber": "BAMP",
+        "cloudName": "基础服务云"
+      },
+      {
+        "formId": "d105b5d2000033ac",
+        "formNumber": "bd_measureunits",
+        "formName": "计量单位",
+        "modelType": "BaseFormModel",
+        "appId": "83bfebc8000037ac",
+        "appNumber": "base",
+        "appName": "企业建模",
+        "cloudId": "0QLCSO6KKZC9",
+        "cloudNumber": "BAMP",
+        "cloudName": "基础服务云"
+      },
+      {
+        "formId": "09YKM0WC640=",
+        "formNumber": "cos_unit",
+        "formName": "计量单位",
+        "modelType": "MobileFormModel",
+        "appId": "07F9I28F3Z7M",
+        "appNumber": "cosmic_mob_comp",
+        "appName": "移动端组件体验",
+        "cloudId": "83bfebc8000008ac",
+        "cloudNumber": "DEV",
+        "cloudName": "开发服务云"
+      },
+      {
+        "formId": "49da5477000019ac",
+        "formNumber": "bd_measureunitsgroup",
+        "formName": "计量单位分组",
+        "modelType": "BaseFormModel",
+        "appId": "83bfebc8000037ac",
+        "appNumber": "base",
+        "appName": "企业建模",
+        "cloudId": "0QLCSO6KKZC9",
+        "cloudNumber": "BAMP",
+        "cloudName": "基础服务云"
+      },
+      {
+        "formId": "0=K+1=7WM3J2",
+        "formNumber": "ai_vchmeasureunit",
+        "formName": "计量单位取值",
+        "modelType": "DynamicFormModel",
+        "appId": "3815fd110001feac",
+        "appNumber": "ai",
+        "appName": "会计平台",
+        "cloudId": "83bfebc8000002ac",
+        "cloudNumber": "FI",
+        "cloudName": "财务云"
+      },
+      {
+        "formId": "49GLJPTCQ+S3",
+        "formNumber": "pmm_unitmappingedit",
+        "formName": "计量单位映射",
+        "modelType": "DynamicFormModel",
+        "appId": "/FQ504NB63AY",
+        "appNumber": "pmm",
+        "appName": "商城管理",
+        "cloudId": "d746ccf2000145ac",
+        "cloudNumber": "PUR",
+        "cloudName": "SRM云"
+      },
+      {
+        "formId": "3NF51+LOEB0W",
+        "formNumber": "tdm_setting_jldw",
+        "formName": "计量单位映射",
+        "modelType": "BillFormModel",
+        "appId": "/T8ZY4FTDKH1",
+        "appNumber": "tdm",
+        "appName": "涉税数据管理",
+        "cloudId": "/RFOWJE1X=MZ",
+        "cloudNumber": "TAXC",
+        "cloudName": "税务云"
+      },
+      {
+        "formId": "4980MFXIPVG4",
+        "formNumber": "pmm_unitmapping",
+        "formName": "计量单位映射",
+        "modelType": "BaseFormModel",
+        "appId": "/FQ504NB63AY",
+        "appNumber": "pmm",
+        "appName": "商城管理",
+        "cloudId": "d746ccf2000145ac",
+        "cloudNumber": "PUR",
+        "cloudName": "SRM云"
+      }
+    ],
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

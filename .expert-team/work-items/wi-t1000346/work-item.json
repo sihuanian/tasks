@@ -1,0 +1,16 @@
+{
+  "workItemId": "wi-t1000346",
+  "applicationId": "application",
+  "applicationBaseline": {
+    "revision": 0,
+    "snapshotHash": null
+  },
+  "workItemType": "initial-build",
+  "title": "创建采购验收申请单\n\n基本信息：单据编号*、申请日期、截止日期、是否加急、加急原因、备注、申请说明、单据状态*、创建人、审核人；\n采购明细：#、物料名称、单位、申购数量、单价、金额、验收说明\n\n本阶段任务输入已按任务版本 3 冻结；后续任务编辑不改变本阶段依据。\n\n{\"schemaVersion\":1,\"issueId\":\"41393361252257792\",\"issueCode\":\"T1000346\",\"issueTaskId\":\"41393361357115392\",\"roundKey\":\"41393361310978048\",\"issueRevision\":3,\"title\":\"创建采购验收申请单\",\"description\":\"基本信息：单据编号*、申请日期、截止日期、是否加急、加急原因、备注、申请说明、单据状态*、创建人、审核人；\\n采购明细：#、物料名称、单位、申购数量、单价、金额、验收说明\",\"priority\":\"normal\",\"kind\":\"feature\",\"expertTeamId\":\"cosmic-development\",\"workDescription\":\"requirements\",\"attachments\":[],\"upstreamArtifacts\":[]}",
+  "request": "创建采购验收申请单\n\n基本信息：单据编号*、申请日期、截止日期、是否加急、加急原因、备注、申请说明、单据状态*、创建人、审核人；\n采购明细：#、物料名称、单位、申购数量、单价、金额、验收说明\n\n本阶段任务输入已按任务版本 3 冻结；后续任务编辑不改变本阶段依据。\n\n{\"schemaVersion\":1,\"issueId\":\"41393361252257792\",\"issueCode\":\"T1000346\",\"issueTaskId\":\"41393361357115392\",\"roundKey\":\"41393361310978048\",\"issueRevision\":3,\"title\":\"创建采购验收申请单\",\"description\":\"基本信息：单据编号*、申请日期、截止日期、是否加急、加急原因、备注、申请说明、单据状态*、创建人、审核人；\\n采购明细：#、物料名称、单位、申购数量、单价、金额、验收说明\",\"priority\":\"normal\",\"kind\":\"feature\",\"expertTeamId\":\"cosmic-development\",\"workDescription\":\"requirements\",\"attachments\":[],\"upstreamArtifacts\":[]}",
+  "issueId": "41393361252257792",
+  "status": "active",
+  "specId": "cosmic-development-spec",
+  "revision": 0,
+  "createdAt": "2026-12-24T05:22:46.997Z"
+}

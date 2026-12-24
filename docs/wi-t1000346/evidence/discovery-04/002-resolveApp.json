@@ -1,0 +1,19 @@
+{
+  "command": "resolveApp",
+  "selector": "build应用开发",
+  "attempted": true,
+  "ok": false,
+  "result": {
+    "status": false,
+    "errorCode": "APP_TARGET_NOT_FOUND",
+    "message": "No exact application matched the supplied name/code",
+    "data": {
+      "phase": "resolve_app",
+      "success": false,
+      "query": "build应用开发",
+      "queryType": "appName",
+      "totalMatches": 0,
+      "candidates": []
+    }
+  }
+}

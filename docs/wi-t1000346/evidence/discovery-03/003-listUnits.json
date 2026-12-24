@@ -1,0 +1,12 @@
+{
+  "command": "listUnits",
+  "selector": "kdtest_build",
+  "attempted": true,
+  "ok": false,
+  "result": {
+    "data": null,
+    "errorCode": "APP_NOT_FOUND",
+    "message": "应用不存在",
+    "status": false
+  }
+}
