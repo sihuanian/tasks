@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "requirements:1",
+  "receiptType": "cosmic-requirements",
+  "specId": "cosmic-development-spec",
+  "graphRevision": 17,
+  "actionId": "requirements",
+  "inputRevision": 0,
+  "stateVersion": 1,
+  "outcome": "passed",
+  "contentHash": "sha256:750b04df21e2f3600e1f6b2a832bd63318366829abf6eb71539db43b816fc042",
+  "createdAt": "2026-12-24T03:10:46.764Z",
+  "timing": {
+    "startedAt": "2026-12-24T02:57:43.538Z",
+    "completedAt": "2026-12-24T03:10:46.764Z",
+    "durationMs": 783226
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000339/员工培训申请单-PRD.md",
+      "bytes": 29176,
+      "sha256": "sha256:7d1fe7f6b6501c3826f00ec6013b1cf70b861a6da0df96e5f73559a4c819ec9c",
+      "title": "员工培训申请单"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "requirements:clarification",
+      "status": "passed",
+      "readiness": {
+        "mode": "document",
+        "files": [
+          {
+            "path": "/Users/kingdee/lingeebuild-beta/workspaces/4b4fbcfff02bce7a46b3d8070b1f2251/任务/.lingee-multi-repo/tasks/wi-t1000339/repos/repo_992a241a730588dc/docs/wi-t1000339/员工培训申请单-PRD.md",
+            "mode": "document",
+            "semanticHash": "sha256:7d1fe7f6b6501c3826f00ec6013b1cf70b861a6da0df96e5f73559a4c819ec9c",
+            "revision": 1
+          }
+        ],
+        "semanticHash": "sha256:e9f85b352bcb91477f64560bcdc2ba322a3bf88da20da83795eb4b52eea0ac97",
+        "revision": 1
+      }
+    }
+  ]
+}

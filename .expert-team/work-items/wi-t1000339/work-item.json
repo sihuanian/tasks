@@ -1,0 +1,16 @@
+{
+  "workItemId": "wi-t1000339",
+  "applicationId": "application",
+  "applicationBaseline": {
+    "revision": 0,
+    "snapshotHash": null
+  },
+  "workItemType": "initial-build",
+  "title": "创建员工培训申请单\n\n基本信息：单据编号*、申请人、申请部门、申请日期、培训类型、培训机构、培训讲师、预计费用、培训内容、单据状态*、创建人、审核人；\n分录：#、员工姓名、所属部门、岗位、工号、参训状态、备注；\n\n本阶段任务输入已按任务版本 3 冻结；后续任务编辑不改变本阶段依据。\n\n{\"schemaVersion\":1,\"issueId\":\"41356871818293248\",\"issueCode\":\"T1000339\",\"issueTaskId\":\"41356871889596416\",\"roundKey\":\"41356871864430592\",\"issueRevision\":3,\"title\":\"创建员工培训申请单\",\"description\":\"基本信息：单据编号*、申请人、申请部门、申请日期、培训类型、培训机构、培训讲师、预计费用、培训内容、单据状态*、创建人、审核人；\\n分录：#、员工姓名、所属部门、岗位、工号、参训状态、备注；\",\"priority\":\"normal\",\"kind\":\"feature\",\"expertTeamId\":\"cosmic-development\",\"workDescription\":\"requirements\",\"attachments\":[],\"upstreamArtifacts\":[]}",
+  "request": "创建员工培训申请单\n\n基本信息：单据编号*、申请人、申请部门、申请日期、培训类型、培训机构、培训讲师、预计费用、培训内容、单据状态*、创建人、审核人；\n分录：#、员工姓名、所属部门、岗位、工号、参训状态、备注；\n\n本阶段任务输入已按任务版本 3 冻结；后续任务编辑不改变本阶段依据。\n\n{\"schemaVersion\":1,\"issueId\":\"41356871818293248\",\"issueCode\":\"T1000339\",\"issueTaskId\":\"41356871889596416\",\"roundKey\":\"41356871864430592\",\"issueRevision\":3,\"title\":\"创建员工培训申请单\",\"description\":\"基本信息：单据编号*、申请人、申请部门、申请日期、培训类型、培训机构、培训讲师、预计费用、培训内容、单据状态*、创建人、审核人；\\n分录：#、员工姓名、所属部门、岗位、工号、参训状态、备注；\",\"priority\":\"normal\",\"kind\":\"feature\",\"expertTeamId\":\"cosmic-development\",\"workDescription\":\"requirements\",\"attachments\":[],\"upstreamArtifacts\":[]}",
+  "issueId": "41356871818293248",
+  "status": "active",
+  "specId": "cosmic-development-spec",
+  "revision": 0,
+  "createdAt": "2026-12-24T02:57:43.485Z"
+}

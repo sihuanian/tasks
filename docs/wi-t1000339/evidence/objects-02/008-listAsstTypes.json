@@ -1,0 +1,623 @@
+{
+  "command": "listAsstTypes",
+  "selector": "",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": [
+      {
+        "name": "车辆类型",
+        "number": "cartype",
+        "id": "435193230380854272"
+      },
+      {
+        "name": "退货原因",
+        "number": "returnreason",
+        "id": "435196287885863936"
+      },
+      {
+        "name": "公司行业",
+        "number": "companytrade",
+        "id": "438031099730350080"
+      },
+      {
+        "name": "公司规模",
+        "number": "companyscale",
+        "id": "438031283482808320"
+      },
+      {
+        "name": "商品参数",
+        "number": "itemmodel",
+        "id": "439769935971933184"
+      },
+      {
+        "name": "价格政策类型",
+        "number": "pricepolicytype",
+        "id": "475768518978080768"
+      },
+      {
+        "name": "反馈意见类型",
+        "number": "feedbackType",
+        "id": "519410665127990272"
+      },
+      {
+        "name": "作废原因",
+        "number": "invalidreason",
+        "id": "549867003251277824"
+      },
+      {
+        "name": "款项名称",
+        "number": "payname",
+        "id": "577354375991666688"
+      },
+      {
+        "name": "品类分级级别",
+        "number": "CategoryLevel",
+        "id": "1629747818447355904"
+      },
+      {
+        "name": "销售管理",
+        "number": "sales",
+        "id": "587491359389152256"
+      },
+      {
+        "name": "交货方式",
+        "number": "deliverytype",
+        "id": "587491598758081536"
+      },
+      {
+        "name": "银行账户类型",
+        "number": "bankaccounttype",
+        "id": "744151854920842240"
+      },
+      {
+        "name": "结算记录字段扩展",
+        "number": "settlerecord_ext",
+        "id": "746980810434842624"
+      },
+      {
+        "name": "序列号主档状态",
+        "number": "serialnumberstatus",
+        "id": "827985278974081024"
+      },
+      {
+        "name": "应付核销记录字段扩展",
+        "number": "apverifyrecord_ext",
+        "id": "839607605818093568"
+      },
+      {
+        "name": "应收核销记录字段扩展",
+        "number": "arverifyrecord_ext",
+        "id": "839607266532454400"
+      },
+      {
+        "name": "地址",
+        "number": "address",
+        "id": "744995919056865280"
+      },
+      {
+        "name": "评价类型",
+        "number": "PJLX",
+        "id": "1642183090988291072"
+      },
+      {
+        "name": "SCS类型",
+        "number": "scs_type",
+        "id": "780440269702045696"
+      },
+      {
+        "name": "快捷录入字段扩展分类",
+        "number": "EditSettingsInBulk_ext",
+        "id": "829631011070476288"
+      },
+      {
+        "name": "打折原因",
+        "number": "discountreason",
+        "id": "871469075358812160"
+      },
+      {
+        "name": "经营大区",
+        "number": "businessarea",
+        "id": "915169014194388992"
+      },
+      {
+        "name": "经营方式",
+        "number": "businessmode",
+        "id": "915169250862186496"
+      },
+      {
+        "name": "经营品牌",
+        "number": "businessbrand",
+        "id": "915169897581920256"
+      },
+      {
+        "name": "经营业态",
+        "number": "businessformat",
+        "id": "915170816738476032"
+      },
+      {
+        "name": "授信业务品种",
+        "number": "CreditBusinessVariety",
+        "id": "1002106616046288896"
+      },
+      {
+        "name": "职业",
+        "number": "occupation",
+        "id": "926705082425274368"
+      },
+      {
+        "name": "会员类型",
+        "number": "member_type",
+        "id": "926739949481474048"
+      },
+      {
+        "name": "客户地址用途",
+        "number": "customeraddrsspurpose",
+        "id": "1004929181663915008"
+      },
+      {
+        "name": "供应商地址用途",
+        "number": "supplieraddrsspurpose",
+        "id": "1004929405555862528"
+      },
+      {
+        "name": "贸易术语",
+        "number": "tradeTerm",
+        "id": "1002840250222954496"
+      },
+      {
+        "name": "证件类型",
+        "number": "IDType",
+        "id": "749852689801680896"
+      },
+      {
+        "name": "地址类型",
+        "number": "AddressType",
+        "id": "749863555590789120"
+      },
+      {
+        "name": "纪念日类型",
+        "number": "AnniversaryType",
+        "id": "749863728178010112"
+      },
+      {
+        "name": "民族类型",
+        "number": "EthnicType",
+        "id": "749863893047711744"
+      },
+      {
+        "name": "学历",
+        "number": "EducationType",
+        "id": "749863976665356288"
+      },
+      {
+        "name": "生肖",
+        "number": "ZodiacType",
+        "id": "919543205534369792"
+      },
+      {
+        "name": "星座",
+        "number": "ConstellationType",
+        "id": "919544587180073984"
+      },
+      {
+        "name": "车辆级别",
+        "number": "VehicleLevel",
+        "id": "930371709108749312"
+      },
+      {
+        "name": "社会关系",
+        "number": "SocialRelation",
+        "id": "919550552159815680"
+      },
+      {
+        "name": "供应商认证角色",
+        "number": "suppliercertificationrole",
+        "id": "1067188861215601664"
+      },
+      {
+        "name": "考察项目",
+        "number": "inspectproject",
+        "id": "1073146895179826176"
+      },
+      {
+        "name": "问题类型",
+        "number": "questiontype",
+        "id": "1073163434511673344"
+      },
+      {
+        "name": "问题等级",
+        "number": "questionlevel",
+        "id": "1073166479316330496"
+      },
+      {
+        "name": "激励扣减类型",
+        "number": "OCC_INCENTIVECUTTYPE",
+        "id": "1031883359607045120"
+      },
+      {
+        "name": "激励扣减公式",
+        "number": "OCC_FORMULA_ND",
+        "id": "1031883820015795200"
+      },
+      {
+        "name": "退货原因",
+        "number": "occ_returnreason",
+        "id": "1062223569272256512"
+      },
+      {
+        "name": "商品参数",
+        "number": "occ_itemmodel",
+        "id": "1062223811887577088"
+      },
+      {
+        "name": "作废原因",
+        "number": "occ_invalidreason",
+        "id": "1062224069677889536"
+      },
+      {
+        "name": "公司行业",
+        "number": "occ_companytrade",
+        "id": "1062224248489457664"
+      },
+      {
+        "name": "公司规模",
+        "number": "occ_companyscale",
+        "id": "1062224472071026688"
+      },
+      {
+        "name": "反馈意见类型",
+        "number": "occ_feedbackType",
+        "id": "1062224741328566272"
+      },
+      {
+        "name": "专属顾问分配原因",
+        "number": "ConsultantAssignReason",
+        "id": "1082525520932963328"
+      },
+      {
+        "name": "手机国家代码",
+        "number": "CountryCode",
+        "id": "1077526657713153024"
+      },
+      {
+        "name": "调整原因",
+        "number": "ocric_adjustreason",
+        "id": "1078944747550326784"
+      },
+      {
+        "name": "会员类型",
+        "number": "VIP_TYPE",
+        "id": "1069376852109662208"
+      },
+      {
+        "name": "家庭月收入",
+        "number": "FamilyMonthlyIncome",
+        "id": "926871220778024960"
+      },
+      {
+        "name": "用户站外登录应用类型",
+        "number": "user_login_app_type",
+        "id": "1046359517585260544"
+      },
+      {
+        "name": "渠道模式",
+        "number": "OCC_CHANNEL_MODE",
+        "id": "1023843826131074048"
+      },
+      {
+        "name": "角色等级",
+        "number": "OCC_ROLE_GRADE",
+        "id": "1023844197578636288"
+      },
+      {
+        "name": "渠道层级",
+        "number": "OCC_CHANNEL_LEVEL",
+        "id": "1023844401967070208"
+      },
+      {
+        "name": "家庭月收入",
+        "number": "FamilyMonthlyIncome",
+        "id": "1114512927748109312"
+      },
+      {
+        "name": "职业",
+        "number": "occupation",
+        "id": "1114512772995068928"
+      },
+      {
+        "name": "学历",
+        "number": "Education",
+        "id": "1118089472912035840"
+      },
+      {
+        "name": "会员标签颜色",
+        "number": "tag_color",
+        "id": "1124017844321955840"
+      },
+      {
+        "name": "会员标签导入来源",
+        "number": "user_tag_source",
+        "id": "1124585522094960640"
+      },
+      {
+        "name": "促销组号",
+        "number": "occ_promotegroup",
+        "id": "1102834530668138496"
+      },
+      {
+        "name": "阶梯号",
+        "number": "OCC_LADDERNO",
+        "id": "1102835385735729152"
+      },
+      {
+        "name": "产品组/赠品组号",
+        "number": "OCC_GIFTORPROGROUP",
+        "id": "1102837879945711616"
+      },
+      {
+        "name": "指定品赠送-赠品组内执行方式",
+        "number": "OCC_RUNINGROUP",
+        "id": "1102930365028388864"
+      },
+      {
+        "name": "指定品赠送-赠品组间执行方式",
+        "number": "OCC_RUNOUTGROUP",
+        "id": "1102930875106333696"
+      },
+      {
+        "name": "促销政策优先级",
+        "number": "OCDPM_PRIORITIES",
+        "id": "1124411515420819456"
+      },
+      {
+        "name": "股东性质",
+        "number": "GDXZ",
+        "id": "1667412368717590528"
+      },
+      {
+        "name": "评估类型",
+        "number": "evatype",
+        "id": "1341252921827900416"
+      },
+      {
+        "name": "附件分类标签",
+        "number": "FJFL",
+        "id": "1898595618277103616"
+      },
+      {
+        "name": "事项分类",
+        "number": "SXFL",
+        "id": "1682034128268150784"
+      },
+      {
+        "name": "PA_产品",
+        "number": "PA_product",
+        "id": "1408845298624650240"
+      },
+      {
+        "name": "PA_报表项目",
+        "number": "PA_report_item",
+        "id": "1423054862865740800"
+      },
+      {
+        "name": "PA_渠道",
+        "number": "PA_channel",
+        "id": "1408859926419266560"
+      },
+      {
+        "name": "问题类型",
+        "number": "questionType",
+        "id": "1457268864210590720"
+      },
+      {
+        "name": "交流形式",
+        "number": "JLXS",
+        "id": "1681893264724277248"
+      },
+      {
+        "name": "拆分原因",
+        "number": "splitReason",
+        "id": "1459483256301862912"
+      },
+      {
+        "name": "订单执行进度",
+        "number": "orderexecuteschedule",
+        "id": "1383210257408360448"
+      },
+      {
+        "name": "问题细类",
+        "number": "questionSubType",
+        "id": "1450065234726579200"
+      },
+      {
+        "name": "政策类型",
+        "number": "OCC_REBATE_KPI",
+        "id": "1031932212527927296"
+      },
+      {
+        "name": "实施配置中心上线版本状态",
+        "number": "ricc_versionstatus",
+        "id": "1553483065613971456"
+      },
+      {
+        "name": "单位",
+        "number": "som_unit",
+        "id": "1575426089558374400"
+      },
+      {
+        "name": "金融机构档案分析指标",
+        "number": "DAFXZB",
+        "id": "1692954692730450944"
+      },
+      {
+        "name": "产品与服务项目",
+        "number": "CPYFWXM",
+        "id": "1669470344098204672"
+      },
+      {
+        "name": "订单异常原因",
+        "number": "orderexception",
+        "id": "1715961141198468096"
+      },
+      {
+        "name": "PA_预置会计科目",
+        "number": "pa_pas",
+        "id": "1814700925861030912"
+      },
+      {
+        "name": "业务板块",
+        "number": "YWBK",
+        "id": "1853664288292609024"
+      },
+      {
+        "name": "事件类型",
+        "number": "srm_eventtype",
+        "id": "1888386762192261120"
+      },
+      {
+        "name": "工作台领域",
+        "number": "wbdomain",
+        "id": "1946306681990511616"
+      },
+      {
+        "name": "行业",
+        "number": "pmgt_industry",
+        "id": "1387624437804978176"
+      },
+      {
+        "name": "设备类型",
+        "number": "mpdm_eqmodel",
+        "id": "2020429999336603648"
+      },
+      {
+        "name": "商机等级",
+        "number": "BusinessOpportunityLevel",
+        "id": "2017351758048658432"
+      },
+      {
+        "name": "商机标准阶段",
+        "number": "BusinessOpportunityStandardPhase ",
+        "id": "2017354189713180672"
+      },
+      {
+        "name": "商机分类",
+        "number": "BusinessOpportunityCategory",
+        "id": "2017354757059904512"
+      },
+      {
+        "name": "风险类型",
+        "number": "RiskType",
+        "id": "2017356361079194624"
+      },
+      {
+        "name": "风险等级",
+        "number": "RiskLevel",
+        "id": "2017357121917552640"
+      },
+      {
+        "name": "风险来源",
+        "number": "RiskSource",
+        "id": "2017357349282383872"
+      },
+      {
+        "name": "项目延误类型",
+        "number": "ProjectDelayType",
+        "id": "2017366143940953088"
+      },
+      {
+        "name": "计划模板类型",
+        "number": "PlanTemplateType",
+        "id": "2086426347629971456"
+      },
+      {
+        "name": "需求分组",
+        "number": "XQFZ",
+        "id": "2152169440358234112"
+      },
+      {
+        "name": "需求分类",
+        "number": "XQLY",
+        "id": "2180717352151181312"
+      },
+      {
+        "name": "场景卡片模板辅助资料_场景",
+        "number": "bos_matafragtpl_assign_scene",
+        "id": "2195116544822214656"
+      },
+      {
+        "name": "场景卡片模板辅助资料_领域",
+        "number": "bos_matafragtpl_assign_domain",
+        "id": "2254382922337739776"
+      },
+      {
+        "name": "市场",
+        "number": "MARKET_CODE",
+        "id": "2253668198304123904"
+      },
+      {
+        "name": "品名",
+        "number": "BREED_CODE",
+        "id": "2253741745449894912"
+      },
+      {
+        "name": "规格",
+        "number": "SC_CODE",
+        "id": "2253744158634206208"
+      },
+      {
+        "name": "材质",
+        "number": "MQ_CODE",
+        "id": "2253744704195822592"
+      },
+      {
+        "name": "口径",
+        "number": "CALIBER_CODE",
+        "id": "2253745022862263296"
+      },
+      {
+        "name": "品牌（产地）",
+        "number": "MRKBRAND_CODE",
+        "id": "2253745182128374784"
+      },
+      {
+        "name": "分割改制原因",
+        "number": "segresReason",
+        "id": "2246542482504451072"
+      },
+      {
+        "name": "调动类型",
+        "number": "transfertype",
+        "id": "1563784368026052608"
+      },
+      {
+        "name": "离职类型分组",
+        "number": "hrpiQuitTypeGroup",
+        "id": "2183428440156326912"
+      },
+      {
+        "name": "PSC_报表项目",
+        "number": "ReportItem",
+        "id": "2345260413567902720"
+      },
+      {
+        "name": "订单状态",
+        "number": "OrderStatus",
+        "id": "2356009165815641088"
+      },
+      {
+        "name": "履约环节",
+        "number": "fulfillmentlink",
+        "id": "2477757604772823040"
+      },
+      {
+        "name": "订单挂起原因",
+        "number": "ORDER HOLDED",
+        "id": "2355140558567097344"
+      }
+    ],
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

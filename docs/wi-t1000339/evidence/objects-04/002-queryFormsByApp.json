@@ -1,0 +1,78 @@
+{
+  "command": "queryFormsByApp",
+  "selector": "kdtest_build",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": [
+      {
+        "formId": "69YUXG0R2HQW",
+        "formNumber": "kdtest_build_apphome",
+        "formName": "build应用开发_应用首页",
+        "modelType": "DynamicFormModel",
+        "appId": "69YUXB1ZD7NY",
+        "appNumber": "kdtest_build",
+        "appName": "build应用开发",
+        "cloudId": "WR/+=X74SFD",
+        "cloudNumber": "DEMO",
+        "cloudName": "开发演示云",
+        "bizunitId": "69YUXBDXFZ1F"
+      },
+      {
+        "formId": "6=6=2B3Q61QL",
+        "formNumber": "kdtest_leave_req",
+        "formName": "休假申请单",
+        "modelType": "BillFormModel",
+        "appId": "69YUXB1ZD7NY",
+        "appNumber": "kdtest_build",
+        "appName": "build应用开发",
+        "cloudId": "WR/+=X74SFD",
+        "cloudNumber": "DEMO",
+        "cloudName": "开发演示云",
+        "bizunitId": "69YUXBDXFZ1F"
+      },
+      {
+        "formId": "6=DCTM3PZ6ID",
+        "formNumber": "kdtest_vacation_apply",
+        "formName": "休假申请单",
+        "modelType": "BillFormModel",
+        "appId": "69YUXB1ZD7NY",
+        "appNumber": "kdtest_build",
+        "appName": "build应用开发",
+        "cloudId": "WR/+=X74SFD",
+        "cloudNumber": "DEMO",
+        "cloudName": "开发演示云",
+        "bizunitId": "6=DCQVLBQ085"
+      },
+      {
+        "formId": "69YV9FTC0FLV",
+        "formNumber": "kdtest_transfer_apply",
+        "formName": "调岗申请单",
+        "modelType": "BillFormModel",
+        "appId": "69YUXB1ZD7NY",
+        "appNumber": "kdtest_build",
+        "appName": "build应用开发",
+        "cloudId": "WR/+=X74SFD",
+        "cloudNumber": "DEMO",
+        "cloudName": "开发演示云",
+        "bizunitId": "69YUXBDXFZ1F"
+      },
+      {
+        "formId": "6=6D5AHL554D",
+        "formNumber": "kdtest_exp_reimburseme",
+        "formName": "费用报销单",
+        "modelType": "BillFormModel",
+        "appId": "69YUXB1ZD7NY",
+        "appNumber": "kdtest_build",
+        "appName": "build应用开发",
+        "cloudId": "WR/+=X74SFD",
+        "cloudNumber": "DEMO",
+        "cloudName": "开发演示云",
+        "bizunitId": "69YUXBDXFZ1F"
+      }
+    ],
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

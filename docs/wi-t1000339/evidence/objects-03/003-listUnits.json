@@ -1,0 +1,31 @@
+{
+  "command": "listUnits",
+  "selector": "kdtest_hr_personnel",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": {
+      "bizAppId": "5TPAL0N5F0B3",
+      "errorCode": null,
+      "message": null,
+      "success": true,
+      "units": [
+        {
+          "bizAppId": "5TPAL0N5F0B3",
+          "children": [],
+          "description": "",
+          "id": "5TPAL0P3KRCW",
+          "isLeaf": "0",
+          "name": "首页",
+          "number": "MainPage",
+          "parentId": "",
+          "seq": 1,
+          "unitType": null
+        }
+      ]
+    },
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

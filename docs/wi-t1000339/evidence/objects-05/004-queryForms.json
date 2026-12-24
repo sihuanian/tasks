@@ -1,0 +1,25 @@
+{
+  "command": "queryForms",
+  "selector": "kdtest_train",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": [
+      {
+        "formId": "6765VV=K904=",
+        "formNumber": "kdtest_train_info",
+        "formName": "火车信息登记",
+        "modelType": "MobileFormModel",
+        "appId": "5TVYA6JCQ4Q2",
+        "appNumber": "kdtest_krhd_demo",
+        "appName": "开发演示",
+        "cloudId": "WR/+=X74SFD",
+        "cloudNumber": "DEMO",
+        "cloudName": "开发演示云"
+      }
+    ],
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "command": "queryForms",
+  "selector": "bos_position",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": [
+      {
+        "formId": "3=DHXC7JSOQB",
+        "formNumber": "bos_position",
+        "formName": "岗位",
+        "modelType": "BaseFormModel",
+        "appId": "83bfebc8000037ac",
+        "appNumber": "base",
+        "appName": "企业建模",
+        "cloudId": "0QLCSO6KKZC9",
+        "cloudNumber": "BAMP",
+        "cloudName": "基础服务云"
+      },
+      {
+        "formId": "69K+1C/PX50X",
+        "formNumber": "kdtest_bos_position_ext",
+        "formName": "岗位",
+        "modelType": "BaseFormModel",
+        "appId": "5UU4=5XR5FXA",
+        "appNumber": "kdtest_base_ext",
+        "appName": "企业建模",
+        "cloudId": "0QLCSO6KKZC9",
+        "cloudNumber": "BAMP",
+        "cloudName": "基础服务云"
+      },
+      {
+        "formId": "3HGMNAPGFY64",
+        "formNumber": "bos_positionf7treelist",
+        "formName": "岗位f7列表",
+        "modelType": "DynamicFormModel",
+        "appId": "83bfebc8000037ac",
+        "appNumber": "base",
+        "appName": "企业建模",
+        "cloudId": "0QLCSO6KKZC9",
+        "cloudNumber": "BAMP",
+        "cloudName": "基础服务云"
+      },
+      {
+        "formId": "3E05AHP53VKK",
+        "formNumber": "bos_positiontreelist",
+        "formName": "岗位列表",
+        "modelType": "DynamicFormModel",
+        "appId": "83bfebc8000037ac",
+        "appNumber": "base",
+        "appName": "企业建模",
+        "cloudId": "0QLCSO6KKZC9",
+        "cloudNumber": "BAMP",
+        "cloudName": "基础服务云"
+      },
+      {
+        "formId": "649+QRO991NB",
+        "formNumber": "bos_position_parameter",
+        "formName": "岗位单据参数",
+        "modelType": "ParameterFormModel_bill",
+        "appId": "83bfebc8000037ac",
+        "appNumber": "base",
+        "appName": "企业建模",
+        "cloudId": "0QLCSO6KKZC9",
+        "cloudNumber": "BAMP",
+        "cloudName": "基础服务云"
+      }
+    ],
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

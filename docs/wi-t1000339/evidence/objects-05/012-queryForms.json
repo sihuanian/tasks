@@ -1,0 +1,25 @@
+{
+  "command": "queryForms",
+  "selector": "hbss_traintype",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": [
+      {
+        "formId": "/DO=1F4=U40L",
+        "formNumber": "hbss_traintype",
+        "formName": "培训类别",
+        "modelType": "BaseFormModel",
+        "appId": "XYRL3+A8Z+Z",
+        "appNumber": "hbss",
+        "appName": "HR基础服务",
+        "cloudId": "0PEIU203SX4Y",
+        "cloudNumber": "HRMP",
+        "cloudName": "HR基础服务云"
+      }
+    ],
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

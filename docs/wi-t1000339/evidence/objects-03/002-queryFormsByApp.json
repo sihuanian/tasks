@@ -1,0 +1,52 @@
+{
+  "command": "queryFormsByApp",
+  "selector": "kdtest_hr_personnel",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": [
+      {
+        "formId": "5TPCXD25UX7W",
+        "formNumber": "kdtest_hr_personnel",
+        "formName": "企业人员",
+        "modelType": "BillFormModel",
+        "appId": "5TPAL0N5F0B3",
+        "appNumber": "kdtest_hr_personnel",
+        "appName": "企业人员",
+        "cloudId": "83bfebc8000002ac",
+        "cloudNumber": "FI",
+        "cloudName": "财务云",
+        "bizunitId": "5TPAL0P3KRCW"
+      },
+      {
+        "formId": "5TPAL1DNTQGK",
+        "formNumber": "kdtest_hr_personnel_apphome",
+        "formName": "企业人员_应用首页",
+        "modelType": "DynamicFormModel",
+        "appId": "5TPAL0N5F0B3",
+        "appNumber": "kdtest_hr_personnel",
+        "appName": "企业人员",
+        "cloudId": "83bfebc8000002ac",
+        "cloudNumber": "FI",
+        "cloudName": "财务云",
+        "bizunitId": "5TPAL0P3KRCW"
+      },
+      {
+        "formId": "5U74UZJQ30QI",
+        "formNumber": "kdtest_ore_info",
+        "formName": "矿石资料",
+        "modelType": "BaseFormModel",
+        "appId": "5TPAL0N5F0B3",
+        "appNumber": "kdtest_hr_personnel",
+        "appName": "企业人员",
+        "cloudId": "83bfebc8000002ac",
+        "cloudNumber": "FI",
+        "cloudName": "财务云",
+        "bizunitId": "5TPAL0P3KRCW"
+      }
+    ],
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

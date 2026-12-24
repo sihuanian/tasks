@@ -1,0 +1,43 @@
+{
+  "command": "listUnits",
+  "selector": "kdtest_build",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": {
+      "bizAppId": "69YUXB1ZD7NY",
+      "errorCode": null,
+      "message": null,
+      "success": true,
+      "units": [
+        {
+          "bizAppId": "69YUXB1ZD7NY",
+          "children": [],
+          "description": "",
+          "id": "69YUXBDXFZ1F",
+          "isLeaf": "0",
+          "name": "首页",
+          "number": "MainPage",
+          "parentId": "",
+          "seq": 1,
+          "unitType": null
+        },
+        {
+          "bizAppId": "69YUXB1ZD7NY",
+          "children": [],
+          "description": "假勤管理",
+          "id": "6=DCQVLBQ085",
+          "isLeaf": "true",
+          "name": "假勤管理",
+          "number": "attendance",
+          "parentId": "",
+          "seq": 2,
+          "unitType": null
+        }
+      ]
+    },
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}
