@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "app-build:2",
+  "receiptType": "cosmic-app-build",
+  "specId": "cosmic-development-spec",
+  "graphRevision": 17,
+  "actionId": "app-build",
+  "inputRevision": 1,
+  "stateVersion": 2,
+  "outcome": "passed",
+  "contentHash": "sha256:bf9c927efcb1cd77c8bf4e15a8108c4941417e35c81e068f08a637f8a3a9b89e",
+  "createdAt": "2026-12-24T03:46:52.439Z",
+  "timing": {
+    "startedAt": "2026-12-24T03:18:20.618Z",
+    "completedAt": "2026-12-24T03:46:52.439Z",
+    "durationMs": 1711821
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000339/delivery-summary.md",
+      "bytes": 1599,
+      "sha256": "sha256:5151d545a85ac6de36e79caff8ef2ee4a99fe804753005eaf07de6028c212f8d",
+      "title": "build应用开发 — 开发摘要"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "config:form-and-fields",
+      "status": "passed"
+    },
+    {
+      "checkId": "config:employee-no-rule",
+      "status": "passed"
+    },
+    {
+      "checkId": "config:save-validation",
+      "status": "passed"
+    },
+    {
+      "checkId": "config:submit-validation",
+      "status": "passed"
+    },
+    {
+      "checkId": "config:audit-operation",
+      "status": "passed"
+    },
+    {
+      "checkId": "delivery:dym-sync",
+      "status": "passed"
+    },
+    {
+      "checkId": "delivery:card-render",
+      "status": "passed"
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "schemaVersion": "cosmic-test-environment/v1",
+  "baseUrl": "https://feature.kingdee.com:1026/feature_vb",
+  "accountId": "2453077976581943296",
+  "source": "app-build verified target",
+  "application": {
+    "appRoot": "/Users/kingdee/lingeebuild-beta/workspaces/4b4fbcfff02bce7a46b3d8070b1f2251/任务/.lingee-multi-repo/tasks/wi-t1000339/repos/repo_992a241a730588dc/app/kdtest_build",
+    "appCode": "kdtest_build",
+    "appName": "build应用开发",
+    "appId": "69YUXB1ZD7NY"
+  },
+  "forms": [
+    {
+      "formNumber": "kdtest_train_apply",
+      "formName": "员工培训申请单",
+      "previewUrl": "https://feature.kingdee.com:1026/feature_vb/?formId=kdtest_train_apply&aiv=e54b3d37",
+      "listUrl": "https://feature.kingdee.com:1026/feature_vb/?formId=bos_list&type=list&billFormId=kdtest_train_apply&aiv=c227322c"
+    }
+  ],
+  "summarySha256": "sha256:5151d545a85ac6de36e79caff8ef2ee4a99fe804753005eaf07de6028c212f8d",
+  "environmentFile": "/Users/kingdee/lingeebuild-beta/workspaces/4b4fbcfff02bce7a46b3d8070b1f2251/任务/.lingee-multi-repo/tasks/wi-t1000339/repos/repo_992a241a730588dc/app/kdtest_build/_runtime/test-environment.json",
+  "summary": "已完成员工培训申请单的表单、单据头与参训员工分录配置，支持员工姓名带出工号、参训状态默认值、保存/提交/审核流程及单据编号、分录行数和员工姓名等校验；元数据已同步到应用目录。当前仅完成开发配置核对，业务操作尚未在页面验收。",
+  "notes": [
+    "预计费用字段沿用平台金额字段默认值，新建时可能显示为 0；尚未在页面确认是否需改为空白展示。",
+    "单据编号唯一性校验已配置为跨全量数据校验并设置重复提示，但“是否包含暂存数据”的平台属性未能保存；两张暂存单据的唯一性拦截效果需在业务验收时确认。",
+    "分录必录、员工姓名必填的实际页面提示文案及保存、提交、审核的状态流转尚未执行业务运行验收。",
+    "单据未启用主业务组织约束，申请部门与所属部门按组织档案直接选择。"
+  ],
+  "deliveryScope": {
+    "completed": [
+      {
+        "itemId": "F-aa0fd03dd440"
+      },
+      {
+        "itemId": "F-86c9e90f0f97"
+      },
+      {
+        "itemId": "F-7ac5452cced1"
+      },
+      {
+        "itemId": "F-10540405a770"
+      },
+      {
+        "itemId": "F-a2fcd773a706"
+      },
+      {
+        "itemId": "F-c5fd1f0d7e27"
+      },
+      {
+        "itemId": "F-1ecdecc3537f"
+      },
+      {
+        "itemId": "F-c1e1d49a0143"
+      },
+      {
+        "itemId": "F-1d18e5d63490"
+      },
+      {
+        "itemId": "F-9b791f24155e"
+      },
+      {
+        "itemId": "F-938b77e9decd"
+      },
+      {
+        "itemId": "F-fd6e433c415d"
+      },
+      {
+        "itemId": "F-a16f0fea9cb6"
+      },
+      {
+        "itemId": "F-990c5c75da65"
+      },
+      {
+        "itemId": "R1"
+      },
+      {
+        "itemId": "R2"
+      },
+      {
+        "itemId": "R3"
+      },
+      {
+        "itemId": "R4"
+      },
+      {
+        "itemId": "R5"
+      },
+      {
+        "itemId": "R6"
+      },
+      {
+        "itemId": "R7"
+      },
+      {
+        "itemId": "R8"
+      },
+      {
+        "itemId": "R9"
+      },
+      {
+        "itemId": "R10"
+      },
+      {
+        "itemId": "R11"
+      },
+      {
+        "itemId": "D1"
+      },
+      {
+        "itemId": "D2"
+      },
+      {
+        "itemId": "D3"
+      },
+      {
+        "itemId": "D4"
+      },
+      {
+        "itemId": "D5"
+      },
+      {
+        "itemId": "D6"
+      },
+      {
+        "itemId": "D7"
+      },
+      {
+        "itemId": "D8"
+      },
+      {
+        "itemId": "D9"
+      },
+      {
+        "itemId": "D10"
+      },
+      {
+        "itemId": "D11"
+      },
+      {
+        "itemId": "D12"
+      }
+    ],
+    "remaining": [],
+    "evidence": [
+      "表单 kdtest_train_apply（formId 6=FU0HVV=HO4）已创建，单据头与分录 kdtest_apply_trainee 字段及引用关系已回读确认。",
+      "数据模型回读：MainOrg 为空；kdtest_apply_trainee EntryMustInput=true、DefaultRows=0；kdtest_emp_name MustInput=true；kdtest_emp_no Lock=new,edit,submit,audit；kdtest_join_status DefValue=pending；员工姓名到工号的 TakeBasePropertyAction 规则保留。",
+      "保存操作回读：单据编号非空条件校验（请录入单据编号）与单据编号唯一性校验（IsCheckAllEntity=true，单据编号已存在）生效，CodeRuleOp 保留，通用必录校验已移除。",
+      "提交操作回读：仅暂存校验、单据编号唯一性校验、MustInputValidation 启用、单据编号非空条件校验、分录员工姓名非空条件校验共 5 项，SaveParameter Value=B。",
+      "审核操作回读：单据状态必须为已提交的条件校验与流程中校验生效，AuditParameter Value=C；平台在审核时自动记录审核人与审核日期。",
+      "DYM 源码同步成功：app/kdtest_build/metadata/datamodel/8.0.12.0/main/kdtest_build/metadata/kdtest_train_apply.dym 与 kdtest_train_apply.zh_CN.dymx 已落盘；元数据卡片已渲染展示。"
+    ]
+  },
+  "requirementsBaseline": {
+    "path": "员工培训申请单-PRD.md",
+    "sha256": "sha256:7d1fe7f6b6501c3826f00ec6013b1cf70b861a6da0df96e5f73559a4c819ec9c",
+    "revision": 1,
+    "semanticHash": "sha256:cd4a313f714b46264f9079cfffcdee55b320bf14c61bf291d5b8c44721ca5007",
+    "itemHashes": {
+      "F-aa0fd03dd440": "sha256:ef258472a42e71e12a7227eb722e23724b0232942a29951ca02bf3e533d84e2e",
+      "F-86c9e90f0f97": "sha256:3d52be6d474f620cf5b38f58d095775607a61d2d7bb2e25ac755b035a237c6d1",
+      "F-7ac5452cced1": "sha256:1d55f12a26dd2d00d07239dd04e25fd3e1b689c02b26d66aaf347f208afa062a",
+      "F-10540405a770": "sha256:cc07cf76abbdd33d73ad3df364e594188f42a5abf2202ea080b641c678e24561",
+      "F-a2fcd773a706": "sha256:46a26d3e6cdbe98a1813600e88858b7d06e09f26300a2bee2f7da4711f1de8f7",
+      "F-c5fd1f0d7e27": "sha256:38eeb11d95148b58dbc989927354fc1231feab8aa0509c6505b816dc4ee49278",
+      "F-1ecdecc3537f": "sha256:b758d25551e0368979b32d66d942ade213f3044c8cd4e989fcf0419d4913c0c3",
+      "F-c1e1d49a0143": "sha256:ae4afdcbcb6232cb48370f43e3d1308f649c64184a4c2cff473afd098909f401",
+      "F-1d18e5d63490": "sha256:7e72cba1f40405467900b9674178df9bed2f751768a8a75ab70a6784a2f09862",
+      "F-9b791f24155e": "sha256:f66fff244f2b9429c69501df5a8395dd13549e17292a19f5eccaea9abb381667",
+      "F-938b77e9decd": "sha256:bdd91456a81f9d9eecf0c0b7b2040b678c6beae447d7cd70caa59e5c35dabb5c",
+      "F-fd6e433c415d": "sha256:cf781ef7963cdffad6fd8631f066e3b30d45c4443fd442fc64a2e131cdf8cea8",
+      "F-a16f0fea9cb6": "sha256:3acf9caade3782e793daf0f7a9914421b955ecd9a9dfe21c7ef15e0d2e6d91e5",
+      "F-990c5c75da65": "sha256:e3e0f4847f5e95d44f044fb599ca25dac52ece0321e55e4f4dc9bfb32d298557",
+      "R1": "sha256:c37a70169ad056b04151de6084a6483b204f903884f6a2ac25691ed82e315322",
+      "R2": "sha256:a004b637a2a9c7b6b2498db9b8ab1aec81fba592874684720083027d36e27450",
+      "R3": "sha256:6122cb68b74176afa7683a43d090ca47fc1a7b672e8967f90ab1d1edf139a48b",
+      "R4": "sha256:d7632c06590939ef253064ff4704761aedae2715d1ca809fe40f6f28a2c095af",
+      "R5": "sha256:a76be1eca442ed52a6b2245d825e506536b525b4584f1c3285aa9047062090c5",
+      "R6": "sha256:b4fee6589578d0cad5cf6ad0eb511955b58246978e8bd9422d472d6311a6e875",
+      "R7": "sha256:a5e4a212172893f2d49d091cdd8d8dd71218fee817d5715a850d4c6157223bf4",
+      "R8": "sha256:90a34df6a9f7abb896d3d2280c6eda1dd523f31f2d0421a8e74f2a889734a3e3",
+      "R9": "sha256:f776944b0daca692ba3250c235cfb059332c99c141ef51dfbe5492b32dc768ab",
+      "R10": "sha256:eac7f00082ff329b05bf8c2e3b178084d0554e4a0e5b8f3c848ff199e86ca935",
+      "R11": "sha256:3ca2a16475bb18e389ad98e5a11e45f267fc6c4e09cf12e3dc51d5a1dccecc40",
+      "D1": "sha256:5261bd0e151724e5b9e833d41f6f643170ab371d2553622da4f901a56502a635",
+      "D2": "sha256:b98aa09ac4311810c6dcd371b1f417b8b1aab57fd1d99778ab67ccbd0e0c497f",
+      "D3": "sha256:7f78beea8eaf4921e6c7b78c6481bf29d6fc2c3ea51b7835c8e4d26624fe8892",
+      "D4": "sha256:f966fbdebb4ae70265f294e47f7752e35dc7df68159b6385131557363457abfb",
+      "D5": "sha256:62352012e42efe0af03e73593455de3f01c64fbb963321bd30fe0d614abf0d51",
+      "D6": "sha256:23f2480e258ce9b62e9a3a8754e5ec0d7c3cdc7d40e051ff395ec2bac0f0015d",
+      "D7": "sha256:9fd6d85de9490efa1f6f8b9e5783696458d27561dc56d9683cf0dfb2519845c8",
+      "D8": "sha256:d56cfd8c2ef99d73754743b2b94f39021a3bdc0c48e4569cdbdb631083e16918",
+      "D9": "sha256:517bc571a9f1416d6fc9c6e6edee1f81ae5b61959b194c32cddb766fac9abe50",
+      "D10": "sha256:0e0934287cae9c556cf0ed8bdf7f418d5f396f8cde7a566c2a8f68de953550b3",
+      "D11": "sha256:edd5c6c0eee1e4b6e2659d41bc4887175bbea7e37538ebf893fafbf5a0ac37f9",
+      "D12": "sha256:5e0acab524cc463ec38f27d44b4c2b7ca6c80f96c032839a9e59c3f5ffa6bad0",
+      "D13": "sha256:3e9aaef30dc33b42712969bff3a65c7f093d3e120ece9439f1acb8b6e8202c87",
+      "AC-01": "sha256:18429272c908f167929afe749e6d120a13d39116c85787cbcfa65308b15043c3",
+      "AC-02": "sha256:e6fffec5dd4790206aa594200a1001ef5b727eda0ffabf280d515284758a5838",
+      "AC-03": "sha256:a4af789fe767c7c7e22247633de04656f256a6a6f5cd7710d8a93a272cf2c9f7",
+      "AC-04": "sha256:619696faa3e07747eaf4ad661ecafca64f2f2f70baabdec4e014c1e38e330b69",
+      "AC-05": "sha256:a862daa4145c19c567746853254fd59137825a635d8a500d0b9e1baada65ad38",
+      "AC-06": "sha256:9ff7485ac13817a6c58e5414a318d41fd50eaf1ff8904e1334713076e8e5d298",
+      "AC-07": "sha256:c5b732e472d7ccd7358093f0cc6f074fd055fda55e3b433b0d5d1c929dc1b7fe",
+      "AC-08": "sha256:69722d3f6df4176fa50494e1483aaf252cafd4222637cd2780fdd4ccec10f56d",
+      "AC-09": "sha256:dfff5fadf5b13ba920ec1cc0b2d30f96d91f8863754e2396ce55776f690a966f",
+      "AC-10": "sha256:818a2f7eef6a36bd2a570062abddf460afa00cbfd7f01afcd9980690c5ebcafa",
+      "AC-11": "sha256:b13cd4b940b2192c412466efe1eeee31625264c690b3f017293b3bfbd338b088",
+      "AC-12": "sha256:5187c21d77515055df92e0a905801395755b2990017f38f4eadd0a7b0f0859e0",
+      "AC-13": "sha256:6eadd066de32d7fb4ec5f397739ad98ec2c64df9af5f6a408c4936647a9bfc42",
+      "AC-14": "sha256:c26a87701847a7d9520eeb485018bc3d2eb7e13beda513f3fb3344dcf0dc5152",
+      "AC-15": "sha256:ed721fa967c22f5d0f5315dea5ca4e93813a0f48544b1b55bec8f1ea59f107e6",
+      "AC-16": "sha256:0e2ad8c62898f0caeb6d318ecbd1c2766fe2ce785e57731164dd9a99d123a937",
+      "AC-17": "sha256:75d2895daa68ce31e9e8c91c3d71b3e5d3a2bdd993694aef9c207186a8b9e912",
+      "AC-18": "sha256:a456101ec59e30afb4d8c6dcb2e7b55780833239d234d8070b1ab49194d1e3bd",
+      "AC-19": "sha256:f4f0fed59dd13984750df7bd42944d552e91ebd7e5e91c14888707c9cc6154d3",
+      "AC-20": "sha256:b2df38ed908732c3b3714bdd4d72e39b3bfe8d7b2a9a82473359305e66bfcd69",
+      "AC-21": "sha256:fed26ed17d97d9f839f8845a50ce5aab05483f1b08dc5611ed22483fa30cd046"
+    },
+    "sourceContentHash": "sha256:7d1fe7f6b6501c3826f00ec6013b1cf70b861a6da0df96e5f73559a4c819ec9c"
+  }
+}

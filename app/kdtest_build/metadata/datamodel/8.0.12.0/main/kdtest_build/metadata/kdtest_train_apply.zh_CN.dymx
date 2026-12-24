@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DeployMetadata>
+  <MasterId>6=FU0HVV=HO4</MasterId>
+  <Id>6=FU0HVV=HO4</Id>
+  <DesignMetas>
+    <DesignFormMetaL>
+      <Number>kdtest_train_apply</Number>
+      <PkId>6=FVZ9G5XQF2</PkId>
+      <DataXml>
+        <FormMetadata/>
+      </DataXml>
+      <Name>员工培训申请单</Name>
+      <Id>6=FU0HVV=HO4</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignFormMetaL>
+    <DesignEntityMetaL>
+      <Number>kdtest_train_apply</Number>
+      <PkId>6=FVZ9KFCA4X</PkId>
+      <DataXml>
+        <EntityMetadata/>
+      </DataXml>
+      <Name>员工培训申请单</Name>
+      <Id>6=FU0HVV=HO4</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignEntityMetaL>
+  </DesignMetas>
+  <Version>1798083697665</Version>
+  <BOSVersion>1.0</BOSVersion>
+</DeployMetadata>
