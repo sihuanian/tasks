@@ -1,0 +1,25 @@
+{
+  "command": "queryForms",
+  "selector": "组织机构",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": [
+      {
+        "formId": "3TCE0==KGYF4",
+        "formNumber": "isc_demo_org",
+        "formName": "组织机构（演示）",
+        "modelType": "BaseFormModel",
+        "appId": "TV3/VDJ86RC",
+        "appNumber": "iscb",
+        "appName": "集成管理",
+        "cloudId": "TODW24AWKSU",
+        "cloudNumber": "EIP",
+        "cloudName": "集成服务云"
+      }
+    ],
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

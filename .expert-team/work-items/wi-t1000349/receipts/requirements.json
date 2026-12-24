@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "requirements:1",
+  "receiptType": "cosmic-requirements",
+  "specId": "cosmic-development-spec",
+  "graphRevision": 17,
+  "actionId": "requirements",
+  "inputRevision": 0,
+  "stateVersion": 1,
+  "outcome": "passed",
+  "contentHash": "sha256:ee2281a6bf1c125a765395e594f7ad79e1b5803c5c246b83590ecfb657bd61f1",
+  "createdAt": "2026-12-24T10:43:58.136Z",
+  "timing": {
+    "startedAt": "2026-12-24T09:32:07.532Z",
+    "completedAt": "2026-12-24T10:43:58.136Z",
+    "durationMs": 4310604
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000349/表单招聘岗位明细添加备注-PRD.md",
+      "bytes": 17988,
+      "sha256": "sha256:70e1e1cd658a53981db2fe1ddb12e1a803a096392efc02370ddcff7c44a4f622",
+      "title": "表单招聘岗位明细添加备注"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "validate-requirements",
+      "status": "passed"
+    },
+    {
+      "checkId": "requirements:clarification",
+      "status": "passed",
+      "readiness": {
+        "mode": "document",
+        "files": [
+          {
+            "path": "/Users/kingdee/lingeebuild-beta/workspaces/4b4fbcfff02bce7a46b3d8070b1f2251/任务/.lingee-multi-repo/tasks/wi-t1000349/repos/repo_992a241a730588dc/docs/wi-t1000349/表单招聘岗位明细添加备注-PRD.md",
+            "mode": "document",
+            "semanticHash": "sha256:70e1e1cd658a53981db2fe1ddb12e1a803a096392efc02370ddcff7c44a4f622",
+            "revision": 1
+          }
+        ],
+        "semanticHash": "sha256:d3ac0be37ba33e96176a1419fc62459c7971bd8138fd272e5f5fa81bff072f25",
+        "revision": 1
+      }
+    }
+  ]
+}

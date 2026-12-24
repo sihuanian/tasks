@@ -1,0 +1,12 @@
+{
+  "command": "queryForms",
+  "selector": "招聘岗位",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": [],
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

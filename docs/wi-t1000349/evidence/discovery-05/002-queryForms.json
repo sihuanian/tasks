@@ -1,0 +1,37 @@
+{
+  "command": "queryForms",
+  "selector": "招聘申请",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": [
+      {
+        "formId": "6=DU3RD1EU90",
+        "formNumber": "kdtest_recruit_apply",
+        "formName": "招聘申请单",
+        "modelType": "BillFormModel",
+        "appId": "66U0ZE=O4K/3",
+        "appNumber": "kdtest_whc",
+        "appName": "whc演示应用",
+        "cloudId": "WR/+=X74SFD",
+        "cloudNumber": "DEMO",
+        "cloudName": "开发演示云"
+      },
+      {
+        "formId": "6=GP0SGY1RU8",
+        "formNumber": "kdtest_recruit_apply_2",
+        "formName": "招聘申请单",
+        "modelType": "BillFormModel",
+        "appId": "66U0ZE=O4K/3",
+        "appNumber": "kdtest_whc",
+        "appName": "whc演示应用",
+        "cloudId": "WR/+=X74SFD",
+        "cloudNumber": "DEMO",
+        "cloudName": "开发演示云"
+      }
+    ],
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

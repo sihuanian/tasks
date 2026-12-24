@@ -1,0 +1,65 @@
+{
+  "data": {
+    "bizAppName": "whc演示应用",
+    "bizAppNumber": "kdtest_whc",
+    "errorCode": null,
+    "menus": [
+      {
+        "billTypeId": null,
+        "billTypeIds": null,
+        "caption": null,
+        "children": [
+          {
+            "billTypeId": null,
+            "billTypeIds": null,
+            "caption": "招聘需求单",
+            "children": [],
+            "description": "招聘需求单",
+            "devType": null,
+            "formId": "6=9TQRHAJUSM",
+            "formName": "招聘需求单",
+            "formNumber": "kdtest_recruit_demand",
+            "iconShortcut": null,
+            "linkUrl": null,
+            "menuId": "6=9VCR0EKK/L",
+            "menuNumber": "9a4c586f34",
+            "menuType": "page",
+            "name": "招聘需求单",
+            "openType": "MainNewTabPage",
+            "parameter": "{\"caption\":{\"zh_CN\":\"招聘需求单\"}}",
+            "parameterType": "ListShowParameter",
+            "parentMenuId": "6=9VC0233JZR",
+            "permission": null,
+            "seq": 1,
+            "vectorImage": null,
+            "visible": "1"
+          }
+        ],
+        "description": "招聘需求管理",
+        "devType": null,
+        "formId": null,
+        "formName": null,
+        "formNumber": null,
+        "iconShortcut": null,
+        "linkUrl": null,
+        "menuId": "6=9VC0233JZR",
+        "menuNumber": "6728962507",
+        "menuType": "page",
+        "name": "招聘需求管理",
+        "openType": "MainNewTabPage",
+        "parameter": null,
+        "parameterType": null,
+        "parentMenuId": "66U0ZE=O4K/3",
+        "permission": null,
+        "seq": 1,
+        "vectorImage": null,
+        "visible": "1"
+      }
+    ],
+    "message": null,
+    "success": true
+  },
+  "errorCode": "0",
+  "message": null,
+  "status": true
+}

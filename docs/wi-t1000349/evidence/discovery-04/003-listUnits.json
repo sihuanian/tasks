@@ -1,0 +1,103 @@
+{
+  "command": "listUnits",
+  "selector": "kdtest_whc",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": {
+      "bizAppId": "66U0ZE=O4K/3",
+      "errorCode": null,
+      "message": null,
+      "success": true,
+      "units": [
+        {
+          "bizAppId": "66U0ZE=O4K/3",
+          "children": [],
+          "description": "",
+          "id": "66U0ZEBCBDAB",
+          "isLeaf": "0",
+          "name": "首页",
+          "number": "MainPage",
+          "parentId": "",
+          "seq": 1,
+          "unitType": null
+        },
+        {
+          "bizAppId": "66U0ZE=O4K/3",
+          "children": [],
+          "description": "人事管理功能分组",
+          "id": "69XVA+2X8E2U",
+          "isLeaf": "true",
+          "name": "人事管理",
+          "number": "HR",
+          "parentId": "",
+          "seq": 2,
+          "unitType": null
+        },
+        {
+          "bizAppId": "66U0ZE=O4K/3",
+          "children": [],
+          "description": "考勤管理功能分组",
+          "id": "6=7H2IN6E7ZT",
+          "isLeaf": "true",
+          "name": "考勤管理",
+          "number": "attendance",
+          "parentId": "",
+          "seq": 3,
+          "unitType": null
+        },
+        {
+          "bizAppId": "66U0ZE=O4K/3",
+          "children": [],
+          "description": "招聘需求管理功能分组",
+          "id": "6=9T73HYFAE6",
+          "isLeaf": "true",
+          "name": "招聘需求管理",
+          "number": "recruit_demand_mgmt",
+          "parentId": "",
+          "seq": 4,
+          "unitType": null
+        },
+        {
+          "bizAppId": "66U0ZE=O4K/3",
+          "children": [],
+          "description": "行政管理功能分组",
+          "id": "6=COIW30+P=A",
+          "isLeaf": "true",
+          "name": "行政管理",
+          "number": "ADMIN",
+          "parentId": "",
+          "seq": 5,
+          "unitType": null
+        },
+        {
+          "bizAppId": "66U0ZE=O4K/3",
+          "children": [],
+          "description": "合同管理",
+          "id": "6=D533VLOVUU",
+          "isLeaf": "true",
+          "name": "合同管理",
+          "number": "contract_mgmt",
+          "parentId": "",
+          "seq": 6,
+          "unitType": null
+        },
+        {
+          "bizAppId": "66U0ZE=O4K/3",
+          "children": [],
+          "description": "设备维护",
+          "id": "6=DTLRH2GS46",
+          "isLeaf": "true",
+          "name": "设备维护",
+          "number": "eqp_maint",
+          "parentId": "",
+          "seq": 7,
+          "unitType": null
+        }
+      ]
+    },
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

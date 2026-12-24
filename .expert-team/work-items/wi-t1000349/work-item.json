@@ -1,0 +1,16 @@
+{
+  "workItemId": "wi-t1000349",
+  "applicationId": "application",
+  "applicationBaseline": {
+    "revision": 0,
+    "snapshotHash": null
+  },
+  "workItemType": "initial-build",
+  "title": "表单招聘岗位明细添加备注\n\n表单招聘岗位明细添加备注\n\n本阶段任务输入已按任务版本 3 冻结；后续任务编辑不改变本阶段依据。\n\n{\"schemaVersion\":1,\"issueId\":\"41456096388329472\",\"issueCode\":\"T1000349\",\"issueTaskId\":\"41456096501575680\",\"roundKey\":\"41456096459632640\",\"issueRevision\":3,\"title\":\"表单招聘岗位明细添加备注\",\"description\":\"表单招聘岗位明细添加备注\",\"priority\":\"normal\",\"kind\":\"feature\",\"expertTeamId\":\"cosmic-development\",\"workDescription\":\"requirements\",\"attachments\":[],\"upstreamArtifacts\":[]}",
+  "request": "表单招聘岗位明细添加备注\n\n表单招聘岗位明细添加备注\n\n本阶段任务输入已按任务版本 3 冻结；后续任务编辑不改变本阶段依据。\n\n{\"schemaVersion\":1,\"issueId\":\"41456096388329472\",\"issueCode\":\"T1000349\",\"issueTaskId\":\"41456096501575680\",\"roundKey\":\"41456096459632640\",\"issueRevision\":3,\"title\":\"表单招聘岗位明细添加备注\",\"description\":\"表单招聘岗位明细添加备注\",\"priority\":\"normal\",\"kind\":\"feature\",\"expertTeamId\":\"cosmic-development\",\"workDescription\":\"requirements\",\"attachments\":[],\"upstreamArtifacts\":[]}",
+  "issueId": "41456096388329472",
+  "status": "active",
+  "specId": "cosmic-development-spec",
+  "revision": 0,
+  "createdAt": "2026-12-24T09:32:07.489Z"
+}
